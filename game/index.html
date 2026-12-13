@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Leviathan — a tide-chart deckbuilder</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app" aria-live="polite"></div>
+<div id="floaters" aria-hidden="true"></div>
+<!-- Classic scripts in dependency order so the game plays straight from
+     file:// with no server and no network. One file, one job. -->
+<script src="js/cards.js"></script>
+<script src="js/enemies.js"></script>
+<script src="js/state.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/combat.js"></script>
+<script src="js/map.js"></script>
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
